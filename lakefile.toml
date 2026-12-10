@@ -1,0 +1,6 @@
+name = "prw"
+version = "0.1.0"
+defaultTargets = ["Prw"]
+
+[[lean_lib]]
+name = "Prw"
